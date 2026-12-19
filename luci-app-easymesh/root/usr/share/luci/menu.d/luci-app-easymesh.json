@@ -1,0 +1,45 @@
+{
+	"admin/services/easymesh": {
+		"title": "Mesh 组网",
+		"order": 37,
+		"action": {
+			"type": "firstchild"
+		},
+		"depends": {
+			"acl": [ "luci-app-easymesh" ],
+			"uci": { "easymesh": true }
+		}
+	},
+	"admin/services/easymesh/overview": {
+		"title": "网络拓扑",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "easymesh/overview"
+		}
+	},
+	"admin/services/easymesh/quick": {
+		"title": "无线与组网",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "easymesh/quick"
+		}
+	},
+	"admin/services/easymesh/nodes": {
+		"title": "节点管理",
+		"order": 30,
+		"action": {
+			"type": "view",
+			"path": "easymesh/nodes"
+		}
+	},
+	"admin/services/easymesh/advanced": {
+		"title": "高级设置",
+		"order": 40,
+		"action": {
+			"type": "view",
+			"path": "easymesh/advanced"
+		}
+	}
+}
