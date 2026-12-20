@@ -72,7 +72,8 @@ export default {
 				disabled: s.disabled == '1',
 				supported_htmodes: max_ht,
 				supported_channels: chans,
-				supports_80211s: true,
+				/* rtw89/iw 无 mesh point 接口类型 → 禁用 802.11s，回程走 4-addr WDS / multi_ap_bsta */
+				supports_80211s: false,
 				supports_wds: true,
 				woe: { supported: false, active: false }
 			});
